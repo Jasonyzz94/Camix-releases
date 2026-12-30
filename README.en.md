@@ -1,10 +1,10 @@
-<p align="center">
-  <a href="README.md">简体中文</a>　·　<strong>English</strong>　·　<a href="https://github.com/Jasonyzz94/Camix-releases/releases">Android releases</a>　·　<a href="#install-and-update">Install and update</a>
-</p>
+<p align="center"><a href="README.md">简体中文</a>　 /　 <strong>English</strong></p>
 
-![Camix camera bag and a live view of the harbor](screens/camix-en.png)
+<h1 align="center">Camix Camera</h1>
+<p align="center">Pick a camera. Load a roll. What will you shoot today?</p>
+<p align="center"><strong><a href="https://github.com/Jasonyzz94/Camix-releases/releases/latest">Download for Android ↗</a></strong>　 ·　 <a href="#install-and-update">Install and update</a>　 ·　 <a href="https://github.com/Jasonyzz94/Camix-releases/releases">All releases</a></p>
 
-# Camix Camera
+[![Camix camera bag and a live view of the harbor](screens/camix-en.png)](screens/camix-en.png)
 
 **Which camera would you take on a walk?** Slip a 28 mm GR1 into your pocket for street photos. Slow down with an M6 and wind on after each shot. At the water’s edge, try a twin-lens reflex and see how the horizon sits in a square frame.
 
@@ -34,12 +34,14 @@ Revisit your photographs in the in-app gallery, check the shooting settings or o
 
 ## Install and update
 
-This is the official Android release repository for **Camix Direct**. If you installed Camix from an app store, continue to update through that store.
+| Your version | What to do |
+| :--- | :--- |
+| **First install** | [Download Camix Direct 1.1.0 (276) APK](https://github.com/Jasonyzz94/Camix-releases/releases/download/1.1.0-276/Camix-Direct-1.1.0-276.apk) · Android ARM64 · 228.58 MB |
+| **Camix Direct** | Open **Camera Settings → App Update → Check for Updates**. Keep shooting while the download runs. Tap the progress banner to return to it. |
+| **App store edition** | Update through the store where you installed Camix. |
 
-1. Open [Releases](https://github.com/Jasonyzz94/Camix-releases/releases) and choose the `Camix-Direct-…apk` file under **Assets** for a 64-bit ARM Android device. If no APK is listed, the build is not yet available.
-2. In Direct, go to **Camera Settings → App Update → Check for Updates**. After you accept the privacy policy and finish the initial permissions screen, Camix also checks on launch, at most once every 24 hours.
-3. **Stable** offers public releases. **Preview** includes early builds and offers whichever channel has the higher build number.
+When a patch matches your installed APK, Camix downloads just the changes and rebuilds the signed app on your device. If the patch is unavailable, Camix downloads the full APK. After verification, Android asks you to confirm the install.
 
-You decide when to download. Keep shooting while the download runs and tap the progress banner to return to it. Camix verifies the SHA-256 checksum, package name and signing certificate. Android asks you to confirm installation.
+For manual installs, choose the **`.apk`** under **Assets** on the [latest release](https://github.com/Jasonyzz94/Camix-releases/releases/latest). Camix handles `.hpatch` and `update.json` automatically.
 
-[Privacy policy](https://placid-wallaby-076.notion.site/Camix-Privacy-Policy-Camix-43d23c067f3f80a68f6ae3ff4c7b0133) · [Report an issue](https://github.com/Jasonyzz94/Camix-releases/issues) · [简体中文](README.md)
+[Privacy policy](https://placid-wallaby-076.notion.site/Camix-Privacy-Policy-Camix-43d23c067f3f80a68f6ae3ff4c7b0133)　 ·　 [Report an issue](https://github.com/Jasonyzz94/Camix-releases/issues)　 ·　 [简体中文](README.md)
